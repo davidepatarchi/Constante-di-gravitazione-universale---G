@@ -1,3 +1,18 @@
-In questa repository sono presenti la macro ROOT e il file di dati dell'esperimento sulla misura della costante di gravitazione universale G.
+# Analisi Esperimento: Costante di Gravitazione Universale (G)
 
-La macro ROOT gravity_auto_init.C prende in input un file di dati e lo analizza, riportando 2 grafici rappresentanti le prese dati, i loro fit e le rette di deriva dell'oscillazione (nel secondo grafico la retta di deriva è orizzontale perchè la macro effettua una correzione sulla presa dati)
+Questa repository contiene gli strumenti per l'analisi dei dati relativi all'esperimento sulla misura della costante di gravitazione universale $G$.
+
+## Contenuto
+- `gravity_auto_init.C`: Macro ROOT per l'elaborazione e l'analisi automatica dei dati.
+- File di dati (`gravity1.dat` e `gravity.dat`): Dataset raccolti durante l'esperimento.
+
+## Istruzioni per l'uso
+
+Per analizzare un set di dati specifico utilizzando la macro ROOT, è necessario configurare il nome del file all'interno del codice:
+
+1. Apri il file `gravity_auto_init.C` con un editor di testo.
+2. Vai alla **riga 142**.
+3. Sostituisci la stringa predefinita con il nome del tuo file di dati:
+
+```cpp
+void gravity_auto_init(const char *filename="NOME_DEL_TUO_FILE.dat")
