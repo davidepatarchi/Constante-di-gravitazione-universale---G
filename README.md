@@ -4,7 +4,7 @@ Questa repository contiene gli strumenti per l'analisi dei dati relativi all'esp
 
 ## Contenuto
 - `gravity_auto_init.C`: Macro ROOT per l'elaborazione e l'analisi automatica dei dati.
-- File di dati (`gravity1.dat` e `gravity.dat`): Dataset raccolti durante l'esperimento.
+- File di dati (`gravity1.dat` e `gravity2.dat`): Dataset raccolti durante l'esperimento.
 
 ## Istruzioni per l'uso
 
